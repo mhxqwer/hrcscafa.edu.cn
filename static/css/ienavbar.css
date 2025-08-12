@@ -1,0 +1,33 @@
+﻿.logo-wrap{
+    float:left\9;
+}
+.filling{
+	display:none\9;
+}
+.navbar-nav{
+	margin:0px\9;
+}
+.nav-box{
+	width:100%\9;
+}
+.navbar-title-wrap{
+	float:left\9;
+	width:57%\9;
+}
+.right{
+	float:left\9;
+}
+.search{
+	top:-120px;
+}
+.box-search{
+	padding-top:35px
+}
+.box-right{
+	position:absolute;
+	right:0;
+	top:0;
+}
+#vdo{
+	display:none;
+}

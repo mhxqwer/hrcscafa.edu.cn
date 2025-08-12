@@ -1,0 +1,84 @@
+/*.content-wrap{
+    padding: 0 40px 70px 40px;
+}*/
+.main_xxdl{
+    padding-bottom: 30px;
+    /*padding: 0 40px 70px 40px;*/
+}
+.main_xxdl >span{
+    letter-spacing: 0.1em;
+    color: #666;
+}
+.main_xxdl .tukuang{
+    position:relative;
+   /* height:500px;*/
+   /* margin-top: 10px;*/
+}
+.main_xxdl .xxdl_content{
+    position:absolute;
+    top:0;
+    right:0;
+    width:390px;
+    height:500px;
+    background-color: rgba(125, 138, 147, 0.5);
+}
+.main_xxdl .xxdl_content table{
+    margin-top: 25px;
+    color:#ffffff;
+}
+.main_xxdl .xxdl_content table th{
+    font-size:14px;
+    padding-bottom:15px;
+    text-align: left;
+    padding-left: 40px;
+}
+.main_xxdl .xxdl_content table td{
+    font-size:12px;
+    width:120px;
+    padding: 2px 0 2px 40px;
+    text-align: left;
+
+}
+.position-wrap{
+    width:100%;
+    padding-bottom: 30px;
+}
+.map-wrap{
+    height:500px;
+}
+.traffic-route h2{
+    font-size: 14px;
+    color: #333;
+    font-weight: bold;
+    padding: 10px 0 5px 0;
+}
+@media only screen and (max-width: 1280px){
+    .main_xxdl .xxdl_content {
+        position: relative;
+        padding: 25px 20px 25px 0;
+        height: auto !important;
+        width: 100%;
+    }
+    .main_xxdl .xxdl_content table{
+        margin-top: 0px;
+        width:100%;
+    }
+    .main_xxdl .xxdl_content table:last-child{
+        margin-top: 25px;
+    }
+    .main_xxdl .xxdl_content table tr:first-child{
+        float: none;
+    }
+    .main_xxdl .xxdl_content table th{
+        padding-bottom: 10px;
+        padding-left: 35px;
+    }
+    .main_xxdl .xxdl_content table tr{
+        float: left;
+        padding-bottom: 10px;
+    }
+    .main_xxdl .xxdl_content table td{
+        width: auto;
+        padding: 0px 0 0px 35px;
+    }
+}

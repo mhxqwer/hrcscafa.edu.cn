@@ -1,0 +1,152 @@
+.bigdiv{
+    background: #f4f6f6;
+}
+.bannerChannel {
+    overflow: hidden;
+    text-align: center;
+    background-color: #eee;
+    padding: 0 20px;
+    margin: 0 auto;
+    padding-bottom: 20px;
+}
+.div-box{
+    position:relative;
+    margin: 0 auto;
+    max-width: 1050px;
+}
+.content-pic{
+    max-width: 630px;
+}
+.right-wrap{
+    margin: 0px;
+    margin-left: 262px;
+    position: relative;
+}
+.main_r {
+    margin: 60px 20px 0px 0px;
+}
+.organization-list-wrap{
+    display: block;
+    width: 100%;
+    margin: 0px 0px 20px 0px;
+    padding: 14.5px 0;
+}
+.organization-list-wrap ul{
+    margin: 0;
+}
+.organization-list-wrap ul li{
+    display: inline-block;
+    padding: 0 13px;
+}
+.organization-list-wrap ul .active{
+    background: rgb(251, 51, 75);
+}
+.organization-list-wrap ul .cur{
+    background:#f1f1f1;
+}
+.taps02 .sub ul li a{
+    color: #ccc;
+}
+.taps02 .sub ul .cur a{
+    color: #f00;
+}
+.organization-list-wrap ul li a{
+    color: #999;
+    line-height: 150%;
+}
+.organization-list-wrap ul .active a{
+    color: #fff;
+}
+.organization-list-wrap ul .active a:hover{
+    color: #fff;
+}
+.organization-list-wrap ul li a:hover{
+    color: rgb(251, 51, 75);
+}
+.content-wrap {
+    width: 100%;
+    display: block;
+    background: #fff;
+    margin-bottom: 40px;
+    padding: 0 40px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    overflow: hidden;
+    position: relative;
+}
+
+.social-icons-wrap{
+    position: relative;
+    padding-top: 25px;
+    overflow: hidden;
+    border-top: 1px solid #e5e5e5;
+}
+.social-icons-wrap ul{
+    margin: 0px;
+    padding: 0;
+}
+.social-icons-wrap li{
+    float: left;
+    margin-right: 25px;
+    list-style: none;
+}
+.social-icons-wrap li a{
+    display: block;
+    height: 100%;
+    width: 100%;
+}
+.social-icons-wrap li:nth-child(4) img{
+    width: 11px;
+    height: 15px;
+}
+.social-icons-wrap li img{
+    width: 18px;
+    height: 16px;
+}
+@media only screen and (min-width: 1440px){
+    .right-wrap{
+        margin-right: 70px;
+    }
+    .social-icons-wrap{
+        position: fixed;
+        top: 11.6rem;
+        right: 0;
+        border: 0;
+        padding: 0;
+    }
+    .social-icons-wrap li{
+        float: none;
+        width: 70px;
+        height: 70px;
+        margin-right: 0;
+        margin-bottom: 5px;
+        background: #fff;
+        position: relative;
+    }
+    .social-icons-wrap li img{
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        margin-top: -8px;
+        margin-left: -8px;
+    }
+}
+@media only screen and (max-width: 1084px) {
+    .right-wrap {
+        margin-left: 25.5%;
+    }
+}
+@media only screen and (max-width: 768px) {
+    .right-wrap {
+        margin-left: 48px;
+    }
+    .main_r {
+        margin: 60px 0px 0px 0px;
+    }
+    .content-wrap{
+        padding: 25px 15px;
+    }
+}
+element.style {
+    margin: 0;
+}
